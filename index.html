@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS TECH // Plataformas Digitais &amp; UX</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Fundo decorativo animado -->
+  <div class="fundo-animado" aria-hidden="true"></div>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <div>
+        <p class="selo-chamativo">⚡ PLATAFORMAS DIGITAIS &amp; INOVAÇÃO</p>
+        <h1 class="titulo-destaque">NEXUS <span>PLATAFORMAS</span></h1>
+      </div>
+
+      <nav class="navegacao" aria-label="Navegação principal">
+        <a href="#artigos">Artigos</a>
+        <a href="#joguinho">Minijoguinho</a>
+        <a href="#colaboracao">Autoria &amp; Refs</a>
+        <button id="theme-toggle" class="btn-tema" type="button" aria-pressed="true">
+          ☀️ Modo Claro
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container principal">
+    <section class="hero-chamativo" aria-labelledby="titulo-hero">
+      <h2 id="titulo-hero" class="subtitulo-chamativo">
+        UX PODEROSA, FLEXBOX RESPONSIVO E CULTURA TECH COLABORATIVA
+      </h2>
+      <p>
+        Explore como plataformas digitais modernas combinam interfaces rápidas, layouts
+        adaptáveis com <strong>Flexbox</strong>, interatividade em <strong>JavaScript</strong>
+        e produção coletiva com crédito de autoria e fontes verificadas.
+      </p>
+    </section>
+
+    <section id="artigos" aria-labelledby="titulo-artigos">
+      <h2 id="titulo-artigos" class="titulo-secao">🔥 Informações &amp; Artigos sobre Tecnologia</h2>
+
+      <div class="grid-flexbox">
+        <article class="card">
+          <span class="tag tag-ciano">UX &amp; INTERFACES</span>
+          <h3>Microinterações e UX que reduzem o atrito</h3>
+          <p>
+            Botões com resposta visual imediata, hierarquia tipográfica clara e contraste
+            bem calibrado tornam a navegação intuitiva em qualquer dispositivo.
+          </p>
+          <footer class="card-meta">
+            <span>✍️ Ana Souza</span>
+            <time datetime="2026-12-08">08 Dez 2026</time>
+          </footer>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-magenta">FLEXBOX &amp; WEB</span>
+          <h3>Layouts fluidos com CSS Flexbox</h3>
+          <p>
+            Com <code>display: flex</code>, <code>flex-wrap: wrap</code> e <code>gap</code>,
+            os blocos se ajustam com naturalidade entre telas largas e celulares.
+          </p>
+          <footer class="card-meta">
+            <span>✍️ Lucas Mendes</span>
+            <time datetime="2026-12-05">05 Dez 2026</time>
+          </footer>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-amarelo">PLATAFORMAS &amp; JS</span>
+          <h3>JavaScript interativo: temas e jogos no browser</h3>
+          <p>
+            O JavaScript manipula o DOM em tempo real, salva preferências no
+            <code>localStorage</code> e dá vida a experiências interativas como minijogos.
+          </p>
+          <footer class="card-meta">
+            <span>✍️ Carla Oliveira</span>
+            <time datetime="2026-12-01">01 Dez 2026</time>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Minijoguinho interativo de tecnologia -->
+    <section id="joguinho" class="zona-jogo" aria-labelledby="titulo-jogo">
+      <div class="jogo-topo">
+        <div>
+          <span class="tag tag-roxo">🎮 DESAFIO INTERATIVO</span>
+          <h2 id="titulo-jogo" class="titulo-secao">Arcade Tech: Acerte o Conceito!</h2>
+        </div>
+        <div class="placar-box" aria-live="polite">
+          <span>Pontos: <strong id="pontuacao">0</strong></span>
+          <span>Rodada: <strong id="rodada">1 / 4</strong></span>
+        </div>
+      </div>
+
+      <p id="pergunta-jogo" class="pergunta-jogo">Carregando desafio...</p>
+      <div id="opcoes-jogo" class="opcoes-flexbox" role="group" aria-label="Opções do jogo"></div>
+      <p id="feedback-jogo" class="feedback-jogo" role="status" aria-live="polite"></p>
+
+      <div class="jogo-acoes">
+        <button id="btn-proximo" class="btn-acao" type="button" disabled>Próxima pergunta ➡️</button>
+        <button id="btn-reiniciar" class="btn-secundario" type="button">Reiniciar jogo</button>
+      </div>
+    </section>
+
+    <!-- Produção colaborativa, autoria e referências -->
+    <section id="colaboracao" class="painel-colaboracao" aria-labelledby="titulo-colab">
+      <h2 id="titulo-colab" class="titulo-secao">🤝 Produção Colaborativa, Autoria e Referências</h2>
+      <p>
+        Todo conteúdo colaborativo ganha credibilidade quando registra quem escreveu, quem
+        revisou e quais referências técnicas sustentam as afirmações.
+      </p>
+
+      <div class="colunas-colab">
+        <div class="box-info">
+          <h3>Autoria &amp; Fluxo Colaborativo</h3>
+          <ul>
+            <li><strong>Autores:</strong> Ana Souza, Lucas Mendes e Carla Oliveira.</li>
+            <li><strong>Revisão em equipe:</strong> Revisão cruzada de código, UX e clareza textual.</li>
+            <li><strong>Crédito e licença:</strong> Atribuição explícita por artigo sob licença CC BY 4.0.</li>
+          </ul>
+        </div>
+
+        <div class="box-info">
+          <h3>Referências</h3>
+          <ol class="lista-referencias">
+            <li>MDN Web Docs — Guia de Flexbox, HTML semântico e DOM JavaScript.</li>
+            <li>Nielsen Norman Group — Princípios de usabilidade e feedback em interfaces.</li>
+            <li>W3C (WAI) — Boas práticas de acessibilidade e contraste de cores.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p><strong>NEXUS PLATAFORMAS</strong> — Blog interativo de Tecnologia e UX.</p>
+      <p>HTML5 • CSS3 (Flexbox) • JavaScript</p>
+    </div>
+  </footer>
+</body>
+</html>
